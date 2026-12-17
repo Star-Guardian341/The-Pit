@@ -1,0 +1,13 @@
+.godot/
+.*log
+.test*
+*.tmp
+*.log
+*.zip
+*.bak
+*~
+.trace.gd
+.DS_Store
+Thumbs.db
+desktop.ini
+pit_court_ledger_v1.json
